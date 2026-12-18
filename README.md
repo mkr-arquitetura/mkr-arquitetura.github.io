@@ -2,7 +2,7 @@
 
 Sistema de estudos de viabilidade financeira imobiliária da EZE Arquitetura e Gestão.
 
-- `index.html` — o sistema inteiro (página única). Publicado pelo GitHub Pages em https://eze-arquitetura.github.io, sem etapa de build.
+- `index.html` — o sistema inteiro (página única). Publicado pelo GitHub Pages em o endereço do GitHub Pages, sem etapa de build.
 - `supabase/schema.sql` — estrutura do banco e regras de acesso. Rodar uma vez no SQL Editor do Supabase.
 
 ## Como funciona o acesso

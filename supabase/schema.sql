@@ -1,4 +1,4 @@
--- EZE Viabilidade — estrutura do banco (rode uma vez no Supabase: SQL Editor → New query → colar → Run)
+-- MK-R Arquitetura (viabilidade financeira) — estrutura do banco (rode uma vez no Supabase: SQL Editor → New query → colar → Run)
 
 create table if not exists public.acessos (
   email text primary key check (email = lower(email)),

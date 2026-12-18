@@ -1,4 +1,4 @@
-# EZE Viabilidade
+# MK-R Arquitetura (viabilidade financeira)
 
 Sistema de estudos de viabilidade financeira imobiliária da EZE Arquitetura e Gestão.
 

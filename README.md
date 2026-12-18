@@ -1,6 +1,6 @@
 # MK-R Arquitetura (viabilidade financeira)
 
-Sistema de estudos de viabilidade financeira imobiliária da EZE Arquitetura e Gestão.
+Sistema de estudos de viabilidade financeira imobiliária da MK-R Arquitetura.
 
 - `index.html` — o sistema inteiro (página única). Publicado pelo GitHub Pages em o endereço do GitHub Pages, sem etapa de build.
 - `supabase/schema.sql` — estrutura do banco e regras de acesso. Rodar uma vez no SQL Editor do Supabase.
